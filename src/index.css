@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+html,
+body,
+#root{
+    margin:0;
+    padding:0;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+    background:#F5F7FB;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+button{
+    cursor:pointer;
+}
+
+input{
+    font-family:inherit;
+}
